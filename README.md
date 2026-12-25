@@ -15,6 +15,6 @@ pip install pandas
 python main.py
 ```
 
-One honest note: the code loads its data and images from a `Flashy-main` folder path, and those files are not in this repo, so you will need to add `data/Japanese_words.csv` and the card/button images and adjust the paths before it runs.
+Run it from the repo root, since the code loads its data and images from the `Flashy-main` folder.
 
 Fuad Tafese — github.com/fuad-tafese-dev
